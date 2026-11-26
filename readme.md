@@ -10,7 +10,7 @@ ${\text{\color{#d3c6e1} ݂ ݂۫ㅤ₊ ˚   }}$
   
 ${\text{\color{#a79dd5} be free to int ! ㅤ ㅤ  ˚₊   ㅤ   c+h VERY appreciated :D :D  }}$
 
-${\text{\color{#7b74cb} me ces soirev me 17 y.o. me like YAOI ㅤ ๋࣭ ㅤ ˖  }}$
+${\text{\color{#7b74cb}  ㅤ ๋࣭ ㅤ ˖  }}$
 
 ㅤ ㅤㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ  <sub>${\text{\color{#7b74cb} img cr @jugve jkm on twt  }}$</sub>
 
