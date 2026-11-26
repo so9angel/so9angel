@@ -6,7 +6,7 @@
 
 ${\text{\color{#fce8c7} ʚ ♡ ɞ  }}$
   
-${\text{\color{#d3c6e1} ݂ ݂۫ㅤ₊ ˚ esfj sx/so 297 ese fevl sang-chol  }}$
+${\text{\color{#d3c6e1} ݂ ݂۫ㅤ₊ ˚   }}$
   
 ${\text{\color{#a79dd5} be free to int ! ㅤ ㅤ  ˚₊   ㅤ   c+h VERY appreciated :D :D  }}$
 
