@@ -8,7 +8,7 @@ ${\text{\color{#fce8c7} ʚ ♡ ɞ  }}$
   
 ${\text{\color{#d3c6e1} ݂ ݂۫ㅤ₊ ˚   }}$
   
-${\text{\color{#a79dd5} be free to int ! ㅤ ㅤ  ˚₊   ㅤ   c+h VERY appreciated :D :D  }}$
+${\text{\color{#a79dd5} feel free to int ! ㅤ ㅤ  ˚₊   ㅤ   c+h VERY appreciated :D :D  }}$
 
 ${\text{\color{#7b74cb}  ㅤ ๋࣭ ㅤ ˖  }}$
 
